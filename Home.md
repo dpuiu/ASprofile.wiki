@@ -84,7 +84,6 @@ cd ASprofile.*
   [v1; ref status: awaiting peer review, https://f1000r.es/1p0] 
   *F1000Research* 2013, **2**:188 (doi:10.12688/f1000research.2-188.v1).
 
-![NSFlogo](nsf1.gif)
 
 This work was supported in part by NSF grant
 [ABI-1159078](https://www.nsf.gov/awardsearch/showAward.do?AwardNumber=1159078) to Liliana Florea and NIH grant R01-HG006677 to Steven L. Salzberg.
